@@ -1,0 +1,136 @@
+/* --- General --- */
+
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+*{
+    margin: 0px;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+img,
+svg,
+video {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    line-height: 1.12;
+}
+
+h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h2 {
+    font-size: clamp(1.5rem, 2.6vw, 2rem);
+}
+
+h3 {
+    font-size: 1.2rem;
+}
+
+ul,
+ol {
+    padding-left: 1.25rem;
+}
+
+a{
+    text-decoration: none;
+}
+
+:focus-visible {
+    outline-width: 2px;
+    outline-style: solid;
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+/* --- Header --- */
+
+header{
+    padding: 25px;
+    display: flex;
+}
+
+nav{
+    display: flex;
+}
+
+nav a{
+    color: black;
+    padding: 14px 20px;
+    text-align: center;
+}
+
+nav a:hover{
+    color: silver;
+}
+
+/* --- Body --- */
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.main {
+  flex: 70%;
+  padding: 20px;
+}
+
+main {
+  flex: 70%;
+  padding: 20px;
+}
+
+/* --- Footer --- */
+
+footer {
+  padding: 20px;
+  text-align: center;
+}
+
+/* --- Responsive --- */
+
+@media screen and (max-width: 700px) {
+  container, nav {
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
