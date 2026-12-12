@@ -1,13 +1,10 @@
-/* --- General --- */
+/* --- Base --- */
 
 *,
 *::before,
-*::after{
+*::after {
     box-sizing: border-box;
-}
-
-*{
-    margin: 0px;
+    margin: 0;
 }
 
 html {
@@ -57,68 +54,119 @@ ol {
     padding-left: 1.25rem;
 }
 
-a{
+a {
     text-decoration: none;
+    color: inherit;
 }
 
 :focus-visible {
-    outline-width: 2px;
-    outline-style: solid;
+    outline: 2px solid currentColor;
     outline-offset: 3px;
     border-radius: 2px;
 }
 
 /* --- Header --- */
 
-header{
-    padding: 25px;
+header {
+    /*position: sticky;
+    top: 0;
+    z-index: 100;*/
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 5%;
 }
 
-nav{
+/* Logo PID */
+header > a {
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 0.08em;
+    padding: 0.35rem 0.65rem;
+    border: 1.5px solid currentColor;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+header > a:hover {
+    background-color: #111;
+    color: #fff;
+}
+
+nav {
     display: flex;
+    align-items: center;
+    gap: 1.75rem;
 }
 
-nav a{
-    color: black;
-    padding: 14px 20px;
-    text-align: center;
+nav a {
+    position: relative;
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333;
+    transition: color 0.2s ease;
 }
 
-nav a:hover{
-    color: silver;
+/*
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 2px;
+    background-color: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.25s ease;
+}
+*/
+
+nav a:hover {
+    color: #000;
 }
 
-/* --- Body --- */
+/*
+nav a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+*/
 
-.container {
-  display: flex;
-  flex-wrap: wrap;
+/* --- Layout --- */
+
+.page-layout {
+    display: flex;
+    flex-wrap: wrap;
 }
 
-.main {
-  flex: 70%;
-  padding: 20px;
+.sidebar {
+    display: none;
 }
 
 main {
-  flex: 70%;
-  padding: 20px;
+    flex: 1 1 70%;
+    padding: 20px;
 }
 
 /* --- Footer --- */
 
 footer {
-  padding: 20px;
-  text-align: center;
+    padding: 20px;
+    text-align: center;
+    background-color: lightgray;
+    border-top: 1px thin gray;
 }
 
 /* --- Responsive --- */
 
 @media screen and (max-width: 700px) {
-  container, nav {
-    flex-direction: column;
-  }
+    header,
+    .page-layout,
+    nav {
+        flex-direction: column;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {

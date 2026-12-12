@@ -1,203 +1,180 @@
-<!DOCTYPE HTML>
-<html html="fr">
-	<head>
-		<meta charset="utf-8">
-		<link rel="stylesheet" href="style/base.css">
-		<title>Papa Ibrahima Diop</title>
-	</head>
-	<style>
-    	#cv-button {
-    		position: fixed;
-    		bottom: 0;
-    		right: 0;
-    		margin: 20px;
-    		border: 4px solid #000;
-    		border-radius: 50%;
-    		height: 50px;
-    		width: 50px;
-    		display: inline-flex;
-    		align-items: center;
-    		justify-content: center;
-    		background: #fff;
-    		color: #000;
-    	}
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="style/base.css" />
+        <link rel="stylesheet" href="style/portfolio.css" />
+        <link rel="stylesheet" href="style/theme.css" />
+        <title>Papa Ibrahima Diop</title>
+    </head>
+    <body>
+        <a id="cv-button" href="doc/cv.pdf" aria-label="Télécharger le CV">CV</a>
 
-		#about{
-		    height: 50vh;
-		    display: flex;
-			align-items: center;
-			justify-content: space-evenly;
-			text-align: center;
-			img{
-			    height: 25vh;
-				width: auto;
-				border-radius: 50%;
-			}
-		}
+        <header>
+            <a href="#">/PID</a>
+            <nav aria-label="Navigation principale">
+                <a href="#about">À propos</a>
+                <a href="#stack">Stack technologique</a>
+                <a href="#projects">Projets réalisés</a>
+                <a href="#contact">Me contacter</a>
+            </nav>
+        </header>
 
-		#projects .projects-grid {
-          display: grid;
-          grid-template-columns: repeat(3, minmax(260px, 1fr));
-          gap: 1.5rem;
-        }
+        <div class="page-layout">
+            <aside class="sidebar" aria-hidden="true"></aside>
 
-        #projects .project-card:hover {
-            border: gold;
-        }
-
-        #projects .project-card img {
-          display: block;
-          width: 100%;
-          min-height: 250px;
-          aspect-ratio: 16/9;
-          object-fit: cover;
-        }
-
-        #contact {
-          display: grid;
-          gap: 1.5rem;
-          max-width: 600px;
-        }
-
-        #contact .contact-links {
-          display: grid;
-          grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-          gap: 1rem;
-        }
-
-        #contact form {
-          display: grid;
-          gap: 1rem;
-        }
-
-        #contact .form-group {
-          display: grid;
-          gap: 0.35rem;
-        }
-
-        @media screen and (max-width: 320px) {
-           ul {
-              grid-template-columns: repeat(auto-fill, minmax(100%, 1fr));
-           }
-        }
-	</style>
-	<body>
-		<a id="cv-button" href="doc/cv.pdf" aria-label="Télécharger le CV">CV</a>
-
-		<header>
-		    <a href="#">PID</a>
-			<nav>
-				<a href="#about">About me</a>
-				<a href="#stack">Stack technologique</a>
-				<a href="#projets">Projets réalisés</a>
-				<a href="#contact">Me contacter</a>
-			</nav>
-		</header>
-
-		<div class="container">
-		    <div class="side"></div>
-    		<main>
-    			<div id="about">
-    				<span class="card">
-    					<h1>Papa Ibrahima Diop</h1>
-    					<h2>Devops Junior | Développeur logiciel | Développeur web</h2>
+            <main>
+                <section id="about" class="hero">
+                    <div class="hero-intro">
+                        <h1>Papa Ibrahima Diop</h1>
+                        <h2>
+                            DevOps | Développeur logiciel | Développeur web
+                        </h2>
                         <p>
-    						Étudiant en informatique & Aspirant
-    						DevOps. Passionné par l'automatisation,
-    						l'écosystème Linux et l'amélioration
-    						continue.
-    					</p>
-    				</span>
-                    <img src="assets/me.png" alt="Me">
-    			</div>
+                            Étudiant en informatique &amp; Aspirant DevOps.
+                            Passionné par l'automatisation, l'écosystème Linux
+                            et l'amélioration continue.
+                        </p>
+                    </div>
+                    <img
+                        src="assets/me.png"
+                        alt="Portrait de Papa Ibrahima Diop"
+                    />
+                </section>
 
-    			<section id="projects" aria-labelledby="projects-heading">
-                     <h2 id="projects-heading">Projets Réalisés</h2>
+                <section id="projects" aria-labelledby="projects-heading">
+                    <h2 id="projects-heading">Projets Réalisés</h2>
 
-                     <div class="projects-grid">
-                       <article class="project-card">
-                         <h3>Conception d'un média d'installation pour les instituts</h3>
-                         <img src="assets/ucad_projet_licence.png" alt="Aperçu du média d'installation Ubuntu avec OpenLDAP, FreeRadius et Samba">
-                         <p>
-                           J'ai conçu une image ISO basée sur Ubuntu configurée pour installer et
-                           paramétrer automatiquement OpenLDAP, FreeRadius et Samba afin de déployer
-                           un annuaire de type Active Directory dans un institut.
-                         </p>
-                         <a href="https://github.com/NoSeaBass/UCAD-projet-licence">Lien GitHub</a>
-                       </article>
+                    <div class="projects-grid">
+                        <article class="project-card">
+                            <h3>
+                                Conception d'un média d'installation pour les
+                                instituts
+                            </h3>
+                            <img
+                                src="assets/ucad_projet_licence.png"
+                                alt="Aperçu du média d'installation Ubuntu avec OpenLDAP, FreeRadius et Samba"
+                            />
+                            <p>
+                                J'ai conçu une image ISO basée sur Ubuntu
+                                configurée pour installer et paramétrer
+                                automatiquement OpenLDAP, FreeRadius et Samba
+                                afin de déployer un annuaire de type Active
+                                Directory dans un institut.
+                            </p>
+                            <a
+                                href="https://github.com/NoSeaBass/UCAD-projet-licence"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Lien GitHub</a
+                            >
+                        </article>
 
-                       <article class="project-card">
-                         <h3>Gestion Section</h3>
-                         <img src="assets/gestion_compte.png" alt="Exécution du script shell gestcomptes1 dans le terminal">
-                         <p>
-                           Script shell (<code>gestcomptes1</code>) dédié à l'administration des
-                           comptes utilisateurs sur un serveur destiné aux étudiants en informatique
-                           de l'UCAD.
-                         </p>
-                         <a href="https://github.com/NoSeaBass/gestion_section">Lien GitHub</a>
-                       </article>
+                        <article class="project-card">
+                            <h3>Gestion Section</h3>
+                            <img
+                                src="assets/gestion_compte.png"
+                                alt="Exécution du script shell gestcomptes1 dans le terminal"
+                            />
+                            <p>
+                                Script shell (<code>gestcomptes1</code>) dédié à
+                                l'administration des comptes utilisateurs sur un
+                                serveur destiné aux étudiants en informatique de
+                                l'UCAD.
+                            </p>
+                            <a
+                                href="https://github.com/NoSeaBass/gestion_section"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Lien GitHub</a
+                            >
+                        </article>
 
-                       <article class="project-card">
-                         <h3>Suñu Auto</h3>
-                         <p>
-                           Application web dynamique permettant à une agence de gérer l'intégralité
-                           de sa flotte de véhicules, de ses offres de location et de sa clientèle.
-                         </p>
-                         <a href="https://github.com/NoSeaBass/SunuAuto">Lien GitHub</a>
-                       </article>
+                        <article class="project-card">
+                            <h3>Suñu Auto</h3>
+                            <p>
+                                Application web dynamique permettant à une
+                                agence de gérer l'intégralité de sa flotte de
+                                véhicules, de ses offres de location et de sa
+                                clientèle.
+                            </p>
+                            <a
+                                href="https://github.com/NoSeaBass/SunuAuto"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Lien GitHub</a
+                            >
+                        </article>
 
-                       <article class="project-card">
-                         <h3>Uni Share</h3>
-                         <p>
-                           Application web dédiée au partage de ressources pédagogiques au sein de
-                           la section informatique.
-                         </p>
-                         <a href="https://github.com/NoSeaBass/Unishare">Lien GitHub</a>
-                       </article>
-                     </div>
-                   </section>
+                        <article class="project-card">
+                            <h3>Uni Share</h3>
+                            <p>
+                                Application web dédiée au partage de ressources
+                                pédagogiques au sein de la section informatique.
+                            </p>
+                            <a
+                                href="https://github.com/NoSeaBass/Unishare"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                >Lien GitHub</a
+                            >
+                        </article>
+                    </div>
+                </section>
 
-                			<section id="contact" aria-labelledby="contact-heading">
-                     <h2 id="contact-heading">Me contacter</h2>
+                <section id="contact" aria-labelledby="contact-heading">
+                    <h2 id="contact-heading">Me contacter</h2>
 
-                     <div class="contact-links">
-                       <ul>
-                         <li>Téléphone : <a href="tel:+221775944007">+221 77 594 40 07</a></li>
-                         <li>Email : <a href="mailto:h.papaibrahima.diop@gmail.com">h.papaibrahima.diop@gmail.com</a></li>
-                       </ul>
+                    <div class="contact-links">
+                        <ul>
+                            <li>
+                                Téléphone :
+                                <a href="tel:+221775944007"
+                                    >+221 77 594 40 07</a
+                                >
+                            </li>
+                            <li>
+                                Email :
+                                <a href="mailto:h.papaibrahima.diop@gmail.com"
+                                    >h.papaibrahima.diop@gmail.com</a
+                                >
+                            </li>
+                        </ul>
 
-                       <ul>
-                         <li><a href="https://www.linkedin.com/in/papaibrahimadiop" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-                         <li><a href="https://github.com/NoSeaBass" target="_blank" rel="noopener noreferrer">GitHub</a></li>
-                       </ul>
-                     </div>
+                        <ul>
+                            <li>
+                                <a
+                                    href="https://www.linkedin.com/in/papaibrahimadiop"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >LinkedIn</a
+                                >
+                            </li>
+                            <li>
+                                <a
+                                    href="https://github.com/NoSeaBass"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >GitHub</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
 
-                     <p class="contact-divider">OU</p>
+                    <div class="contact-divider">
+                        <p>OU</p>
+                    </div>
 
-                     <form action="" method="post">
-                       <div class="form-group">
-                         <label for="contact-name">Nom</label>
-                         <input type="text" id="contact-name" name="name" required>
-                       </div>
+                    <div>
+                        <center><a href="https://wa.me/221707744840">Contactez moi via whatsapp</a></center>
+                    </div>
+                </section>
+            </main>
+        </div>
 
-                       <div class="form-group">
-                         <label for="contact-email">Email</label>
-                         <input type="email" id="contact-email" name="email" required>
-                       </div>
-
-                       <div class="form-group">
-                         <label for="contact-message">Message</label>
-                         <textarea id="contact-message" name="message" rows="5" required></textarea>
-                       </div>
-
-                       <button type="submit">Envoyer</button>
-                     </form>
-                   </section>
-    		</main>
-		</div>
-
-		<footer>
-			<p>&copy; Papa Ibrahima Diop - 2026</p>
-		</footer>
-	</body>
+        <footer>
+            <p>&copy; Papa Ibrahima Diop - 2026</p>
+        </footer>
+    </body>
 </html>
