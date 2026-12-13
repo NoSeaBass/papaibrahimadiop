@@ -6,13 +6,25 @@
         <link rel="stylesheet" href="style/base.css" />
         <link rel="stylesheet" href="style/portfolio.css" />
         <link rel="stylesheet" href="style/theme.css" />
+        <style>
+            #stack{
+                max-width: min(50%,700px);
+                text-align: center;
+            }
+
+            @media screen and (max-width: 700 px) {
+                #stack {
+                    max-wisth: 100%;
+                }
+            }
+        </style>
         <title>Papa Ibrahima Diop</title>
     </head>
     <body>
         <a id="cv-button" href="doc/cv.pdf" aria-label="Télécharger le CV">CV</a>
 
         <header>
-            <a href="#">/PID</a>
+            <a href="#">PID</a>
             <nav aria-label="Navigation principale">
                 <a href="#about">À propos</a>
                 <a href="#stack">Stack technologique</a>
@@ -41,6 +53,16 @@
                         src="assets/me.png"
                         alt="Portrait de Papa Ibrahima Diop"
                     />
+                </section>
+
+                <section id="stack">
+                    <h2>Tech Stack</h2>
+                    <h3>Languages</h3>
+                    <p>Python, C/C++, Java, JavaScript</p>
+                    <h3>Tools</h3>
+                    <p>Git/Github, AI agents</p>
+                    <h3>OS</h3>
+                    <p>Linux and Windows</p>
                 </section>
 
                 <section id="projects" aria-labelledby="projects-heading">
