@@ -10,6 +10,9 @@
             #stack{
                 max-width: min(50%,700px);
                 text-align: center;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-evenly;
             }
 
             @media screen and (max-width: 700 px) {
@@ -57,12 +60,18 @@
 
                 <section id="stack">
                     <h2>Tech Stack</h2>
-                    <h3>Languages</h3>
-                    <p>Python, C/C++, Java, JavaScript</p>
-                    <h3>Tools</h3>
-                    <p>Git/Github, AI agents</p>
-                    <h3>OS</h3>
-                    <p>Linux and Windows</p>
+                    <div>
+                        <h3>Languages</h3>
+                        <p>Python, C/C++, Java, JavaScript</p>
+                    </div>
+                    <div>
+                        <h3>Tools</h3>
+                        <p>Git/Github, AI agents</p>
+                    </div>
+                    <div>
+                        <h3>OS</h3>
+                        <p>Linux and Windows</p>
+                    </div>
                 </section>
 
                 <section id="projects" aria-labelledby="projects-heading">
