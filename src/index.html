@@ -14,24 +14,33 @@
             <a href="#">PID</a>
             <nav aria-label="Navigation principale">
                 <a href="#about">À propos</a>
+                <a href="#description">Description</a>
                 <a href="#stack">Stack technologique</a>
+                <a href="#education">Formations</a>
+                <a href="#certifications">Certifications</a>
                 <a href="#projects">Projets réalisés</a>
                 <a href="#contact">Me contacter</a>
             </nav>
         </header>
 
         <main>
-            <section id="about">
+            <section id="about" aria-labelledby="hero-heading">
                 <div>
-                    <h1>Papa Ibrahima Diop</h1>
-                    <h2>DevOps | Développeur logiciel | Développeur web</h2>
-                    <p>
-                        Étudiant en informatique &amp; Aspirant DevOps.
-                        Passionné par l'automatisation, l'écosystème Linux et
-                        l'amélioration continue.
-                    </p>
+                    <h1 id="hero-heading">Papa Ibrahima Diop</h1>
+                    <h2>Étudiant en informatique aspirant DevOps &amp; Développeur logiciel</h2>
                     <div>
-                        <!--I should add the github and linked icons over herea and bring the links from contact to here so that only my phone number and icon will stay there-->
+                        <a
+                            href="https://www.linkedin.com/in/papaibrahimadiop"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >LinkedIn</a
+                        >
+                        <a
+                            href="https://github.com/NoSeaBass"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            >GitHub</a
+                        >
                     </div>
                 </div>
                 <img
@@ -40,25 +49,101 @@
                 />
             </section>
 
-            <section id="stack">
-                <h2>Tech Stack</h2>
-                <div>
-                    <h3>Languages</h3>
-                    <p>Bash, Python, C/C++, Java, JavaScript</p>
+            <section id="description" aria-labelledby="description-heading">
+                <h2 id="description-heading">Description</h2>
+                <p>
+                    Étudiant en informatique &amp; aspirant DevOps. Passionné par
+                    l'automatisation, l'écosystème Linux et l'amélioration continue,
+                    mais aussi par le développement de logiciels sécurisés et
+                    durables.
+                </p>
+                <p>
+                    J'ai eu, au cours de mon parcours universitaire, à apprendre tout
+                    en pratiquant dans de nombreux domaines, notamment :
+                </p>
+                <ul>
+                    <li>Maintenance informatique</li>
+                    <li>Administration système</li>
+                    <li>Bases de données</li>
+                    <li>Développement web</li>
+                    <li>Développement logiciel</li>
+                </ul>
+            </section>
+
+            <section id="stack" aria-labelledby="stack-heading">
+                <h2 id="stack-heading">Compétences</h2>
+                <div class="stack-item">
+                    <h3>Systèmes</h3>
+                    <p>
+                        Windows et Linux
+                    </p>
                 </div>
-                <div>
-                    <h3>Tools</h3>
-                    <p>Git/Github, Docker, AI agents</p>
+                <div class="stack-item">
+                    <h3>logiciels</h3>
+                    <p>Word, Excel, PowerPoint</p>
                 </div>
-                <div>
-                    <h3>OS</h3>
-                    <p>Linux and Windows</p>
+                <div class="stack-item">
+                    <h3>Stack technologique</h3>
+                    <p>Bash, Python, HTML/CSS, JS, C/C++, Java</p>
                 </div>
+                <div class="stack-item">
+                    <h3>Outils</h3>
+                    <p>Docker, IA</p>
+                </div>
+                <div class="stack-item stack-qualities">
+                    <h3>Qualités</h3>
+                    <ul>
+                        <li>Autonomie, réactivité et rigueur dans le suivi des demandes</li>
+                        <li>Sens du travail en équipe</li>
+                        <li>Adaptation aux nouveautés</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="education" aria-labelledby="education-heading">
+                <h2 id="education-heading">Formations</h2>
+                <article class="education-item">
+                    <h3>Licence en informatique</h3>
+                    <p>Université Cheick Anta Diop de Dakar, Dakar — 2023 – 2026</p>
+                    <p>Formation diplômante.</p>
+                </article>
+            </section>
+
+            <section id="certifications" aria-labelledby="certifications-heading">
+                <h2 id="certifications-heading">Certifications &amp; attestations</h2>
+                <article class="certification-item">
+                    <h3>Linux essentiels : commandes, système &amp; administration</h3>
+                    <p>TECH-KI — Orange Digital Center (Sonatel) — Août 2026</p>
+                    <p>
+                        Formation pratique
+                    </p>
+                    <a
+                        href="doc/attestation_linux_base.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Voir le certificat (PDF)</a
+                    >
+                </article>
+                <article class="certification-item">
+                    <h3>
+                        Linux Avancé : ACL, Services &amp; Gestion des Processus
+                    </h3>
+                    <p>TECH-KI — Orange Digital Center (Sonatel) — Août 2026</p>
+                    <p>
+                        Formation pratique
+                    </p>
+                    <a
+                        href="doc/attestation_linux_advance.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Voir l'attestation (PDF)</a
+                    >
+                </article>
             </section>
 
             <section id="projects" aria-labelledby="projects-heading">
                 <h2 id="projects-heading">Projets Réalisés</h2>
-                <article>  
+                <article>
                     <div class="projects-preview">
                         <img
                             src="assets/ucad_projet_licence.png"
@@ -81,12 +166,12 @@
                             href="https://github.com/NoSeaBass/UCAD-projet-licence"
                             target="_blank"
                             rel="noopener noreferrer"
-                        >Lien GitHub</a
+                            >Lien GitHub</a
                         >
                     </div>
                 </article>
 
-                <article>   
+                <article>
                     <div class="projects-preview">
                         <img
                             src="assets/gestion_compte.png"
@@ -112,7 +197,7 @@
                     </div>
                 </article>
 
-                <article> 
+                <article>
                     <div class="projects-preview"></div>
                     <div>
                         <h3>Suñu Auto</h3>
@@ -123,7 +208,6 @@
                         </p>
                     </div>
                     <div>
-                      
                         <a
                             href="https://github.com/NoSeaBass/SunuAuto"
                             target="_blank"
@@ -133,10 +217,10 @@
                     </div>
                 </article>
 
-                <article> 
+                <article>
                     <div class="projects-preview"></div>
                     <div>
-                        <h3>Uni Share</h3>
+                        <h3>UniShare</h3>
                         <p>
                             Application web dédiée au partage de ressources
                             pédagogiques au sein de la section informatique.
@@ -169,28 +253,16 @@
                     </li>
                 </ul>
 
-                <ul>
-                    <li>
-                        <a
-                            href="https://www.linkedin.com/in/papaibrahimadiop"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            >LinkedIn</a
-                        >
-                    </li>
-                    <li>
-                        <a
-                            href="https://github.com/NoSeaBass"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            >GitHub</a
-                        >
-                    </li>
-                </ul>
-
                 <p>OU</p>
 
-                <p><a href="https://wa.me/221707744840">Contactez moi via whatsapp</a></p>
+                <p>
+                    <a
+                        href="https://wa.me/221707744840"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >Contactez-moi via WhatsApp</a
+                    >
+                </p>
             </section>
         </main>
 

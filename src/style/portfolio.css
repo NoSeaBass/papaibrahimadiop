@@ -82,6 +82,40 @@ header > a:hover {
     text-align: center;
 }
 
+
+/* --- Stack --- */
+
+#stack {
+    grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+    align-items: start;
+    text-align: center;
+}
+
+.stack-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.45rem;
+}
+
+.stack-qualities {
+    grid-column: 1 / -1;
+    text-align: left;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--line);
+}
+
+.stack-qualities h3 {
+    text-align: center;
+}
+
+.stack-qualities ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 2rem;
+    list-style-position: inside;
+    padding-left: 0;
+}
 /* --- Projets --- */
 
 #projects {
